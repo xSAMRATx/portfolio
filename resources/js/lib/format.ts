@@ -1,11 +1,18 @@
 const monthYear = new Intl.DateTimeFormat('en-US', { month: 'short', year: 'numeric' })
 
-export const formatMonthYear = (iso: string): string => monthYear.format(new Date(iso))
+// Parse "2025-07-01" as a local date: new Date(iso) is UTC midnight, which is still
+// June 30 in timezones behind UTC and would show the wrong month.
+const parseIsoDate = (iso: string): Date => {
+  const [year, month, day] = iso.split('-').map(Number)
+  return new Date(year, month - 1, day)
+}
+
+export const formatMonthYear = (iso: string): string => monthYear.format(parseIsoDate(iso))
 
 /** "1 yr 4 mos" style duration between two dates (end defaults to today). */
 export function formatDuration(startIso: string, endIso: string | null): string {
-  const start = new Date(startIso)
-  const end = endIso ? new Date(endIso) : new Date()
+  const start = parseIsoDate(startIso)
+  const end = endIso ? parseIsoDate(endIso) : new Date()
   const months = Math.max(1, (end.getFullYear() - start.getFullYear()) * 12 + end.getMonth() - start.getMonth() + 1)
   const years = Math.floor(months / 12)
   const rest = months % 12

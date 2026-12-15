@@ -18,8 +18,9 @@ class PortfolioSeeder extends Seeder
             'name' => 'Md. Abdul Aziz Samrat',
             'title' => 'Software Engineer · Laravel Backend & Vue/React Frontend',
             'bio' => 'Software engineer focused on Laravel backends, with Vue/Nuxt and React on the front end. '
-                .'I build web applications across travel, e-commerce, ERP, HRM and CRM: RESTful APIs, payment and SMS gateway '
-                .'integrations, MySQL optimisation and production servers.',
+                .'I build web applications across travel, parcel delivery, e-commerce, ERP, HRM and CRM: RESTful APIs, '
+                .'real-time features, payment and SMS gateway integrations, MySQL optimisation and production servers. '
+                .'I also build open-source learning tools for Laravel and Vue developers.',
             'email' => 'mdabdulazizsamrat@gmail.com',
             'location' => 'Dhaka, Bangladesh',
             'social_links' => [
@@ -34,9 +35,9 @@ class PortfolioSeeder extends Seeder
         Skill::query()->delete();
         $skills = [
             'languages' => ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'TypeScript', 'PHP', 'SQL'],
-            'frameworks' => ['Laravel', 'React.js', 'Vue.js / Nuxt', 'Tailwind CSS', 'Bootstrap', 'Inertia.js'],
-            'backend' => ['REST APIs', 'Eloquent / Query Builder', 'MySQL'],
-            'tools' => ['Git / GitHub', 'Composer', 'Nginx', 'Postman', 'Linux server management', 'cPanel'],
+            'frameworks' => ['Laravel', 'React.js', 'Vue.js / Nuxt', 'Tailwind CSS', 'Bootstrap', 'Inertia.js', 'Pinia'],
+            'backend' => ['REST APIs', 'Eloquent / Query Builder', 'MySQL', 'Queues, Jobs & Notifications', 'Sanctum / API Auth'],
+            'tools' => ['Git / GitHub', 'Composer', 'Nginx', 'Postman', 'Linux server management', 'cPanel', 'Vite', 'PHPUnit / Pest', 'Playwright'],
         ];
         foreach ($skills as $category => $names) {
             foreach ($names as $name) {
@@ -47,18 +48,54 @@ class PortfolioSeeder extends Seeder
         Project::query()->delete();
         $projects = [
             [
+                'title' => 'Laravel + Vue Lab',
+                'description' => 'A complete 100-level learning path for Vue 3 inside Laravel: live demos, file-by-file flow explanations, popular packages, uploads, relationships, queues, real-time features and testing.',
+                'tech_stack' => ['Laravel 12', 'Vue 3', 'TypeScript', 'Tailwind CSS', 'Vite'],
+                'repo' => 'laravel-vue-lab',
+                'featured' => true,
+            ],
+            [
+                'title' => 'Flow Tracer — Laravel Element Flow',
+                'description' => 'Open-source Laravel developer tool: Alt+click any element to trace its full flow through CSS, JavaScript, routes, middleware, controllers, queries and responses, with file:line editor links.',
+                'tech_stack' => ['PHP', 'Laravel', 'JavaScript', 'Vite'],
+                'repo' => 'laravel-element-flow',
+                'featured' => true,
+            ],
+            [
+                'title' => 'Bio Vault',
+                'description' => 'Private personal vault with CV and marriage bio-data builders, multiple templates, PDF and DOCX export, documents, bills, expenses, notes and backup/restore.',
+                'tech_stack' => ['Laravel', 'React', 'TypeScript', 'Tailwind CSS'],
+                'repo' => null,
+                'featured' => true,
+            ],
+            [
+                'title' => 'DevVault',
+                'description' => 'Local-first developer learning lab and component library with live previews, visual customizers, generated code, snippets, collections and offline storage.',
+                'tech_stack' => ['React', 'TypeScript', 'Tailwind CSS', 'Dexie / IndexedDB'],
+                'repo' => null,
+                'featured' => true,
+            ],
+            [
+                'title' => 'Portfolio Website',
+                'description' => 'This site: a Laravel project with a React and TypeScript front end, an admin panel, dark and light themes, and a static GitHub Pages build.',
+                'tech_stack' => ['Laravel', 'React', 'TypeScript', 'Tailwind CSS'],
+                'repo' => 'portfolio',
+                'live' => 'https://xsamratx.github.io/',
+                'featured' => false,
+            ],
+            [
                 'title' => 'Role-Based Authentication',
                 'description' => 'Laravel custom role-based auth system with manual login, permissions, and middleware (no external packages).',
                 'tech_stack' => ['PHP', 'Laravel'],
                 'repo' => 'role-based-authentication',
-                'featured' => true,
+                'featured' => false,
             ],
             [
                 'title' => 'Laravel React Inertia CRUD',
                 'description' => 'A CRUD application built with Laravel, React and Inertia.',
                 'tech_stack' => ['Laravel', 'React', 'Inertia', 'TypeScript'],
                 'repo' => 'LARAVEL_REACT_INERTIA_CRUD',
-                'featured' => true,
+                'featured' => false,
             ],
             [
                 'title' => 'Front-end design collection',
@@ -66,13 +103,6 @@ class PortfolioSeeder extends Seeder
                 'tech_stack' => ['HTML', 'CSS', 'JavaScript'],
                 'repo' => 'PROJECT',
                 'live' => 'https://xsamratx.github.io/PROJECT/',
-                'featured' => true,
-            ],
-            [
-                'title' => 'Laravel Inertia Vue UI',
-                'description' => 'User interface built with Laravel, Inertia and Vue.',
-                'tech_stack' => ['Laravel', 'Inertia', 'Vue'],
-                'repo' => 'User_Interface_Laravel_Inertia_Vue',
                 'featured' => false,
             ],
             [
@@ -105,6 +135,7 @@ class PortfolioSeeder extends Seeder
                 'start_date' => '2026-06-10',
                 'end_date' => null,
                 'description' => "Working on CSN Travel with a Laravel API and a Vue/Nuxt front end.\n"
+                    ."Building parcel-delivery backend APIs with rider matching, real-time socket events and notifications.\n"
                     ."Built wholesaler promotional-deal syncing.\n"
                     .'Built scheduled Facebook Page auto-posting through the Meta Graph API.',
             ],
