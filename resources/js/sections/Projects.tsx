@@ -68,7 +68,7 @@ export default function Projects({ projects, loading }: { projects: Project[]; l
   const sorted = [...projects].sort((a, b) => Number(b.featured) - Number(a.featured) || a.order - b.order)
 
   return (
-    <Section id="projects" eyebrow="Projects" title="Things I've built" intro="A selection of work, from business systems to front-end builds.">
+    <Section id="projects" eyebrow="Projects" title="Things I've built" intro="Open-source learning tools, personal products and business systems.">
       {loading && projects.length === 0 ? (
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {[0, 1, 2].map((i) => <Skeleton key={i} className="h-96" />)}
