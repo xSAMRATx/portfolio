@@ -48,6 +48,13 @@ class PortfolioSeeder extends Seeder
         Project::query()->delete();
         $projects = [
             [
+                'title' => 'SamMart — E-commerce Platform',
+                'description' => 'Full e-commerce platform: shop with search and filters, cart and coupons, cash-on-delivery and Stripe online payment with verified webhooks, invoice PDF, order emails, and an admin dashboard with analytics. Covered by automated tests.',
+                'tech_stack' => ['Laravel 13', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'Stripe'],
+                'repo' => 'sammart',
+                'featured' => true,
+            ],
+            [
                 'title' => 'Laravel + Vue Lab',
                 'description' => 'A complete 100-level learning path for Vue 3 inside Laravel: live demos, file-by-file flow explanations, popular packages, uploads, relationships, queues, real-time features and testing.',
                 'tech_stack' => ['Laravel 12', 'Vue 3', 'TypeScript', 'Tailwind CSS', 'Vite'],

@@ -181,6 +181,23 @@
   "projects": [
     {
       "id": 1,
+      "title": "SamMart — E-commerce Platform",
+      "description": "Full e-commerce platform: shop with search and filters, cart and coupons, cash-on-delivery and Stripe online payment with verified webhooks, invoice PDF, order emails, and an admin dashboard with analytics. Covered by automated tests.",
+      "tech_stack": [
+        "Laravel 13",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS 4",
+        "Stripe"
+      ],
+      "image_url": null,
+      "github_url": "https://github.com/xSAMRATx/sammart",
+      "live_url": null,
+      "featured": true,
+      "order": 1
+    },
+    {
+      "id": 2,
       "title": "Laravel + Vue Lab",
       "description": "A complete 100-level learning path for Vue 3 inside Laravel: live demos, file-by-file flow explanations, popular packages, uploads, relationships, queues, real-time features and testing.",
       "tech_stack": [
@@ -194,10 +211,10 @@
       "github_url": "https://github.com/xSAMRATx/laravel-vue-lab",
       "live_url": null,
       "featured": true,
-      "order": 1
+      "order": 2
     },
     {
-      "id": 2,
+      "id": 3,
       "title": "Flow Tracer — Laravel Element Flow",
       "description": "Open-source Laravel developer tool, live on Packagist: Alt+click any element to trace its full flow through CSS, JavaScript, routes, middleware, controllers, queries and responses, with file:line editor links. Install: composer require --dev xsamratx/laravel-element-flow",
       "tech_stack": [
@@ -210,10 +227,10 @@
       "github_url": "https://github.com/xSAMRATx/laravel-element-flow",
       "live_url": "https://packagist.org/packages/xsamratx/laravel-element-flow",
       "featured": true,
-      "order": 2
+      "order": 3
     },
     {
-      "id": 3,
+      "id": 4,
       "title": "Bio Vault",
       "description": "Private personal vault with CV and marriage bio-data builders, multiple templates, PDF and DOCX export, documents, bills, expenses, notes and backup/restore.",
       "tech_stack": [
@@ -226,10 +243,10 @@
       "github_url": null,
       "live_url": null,
       "featured": true,
-      "order": 3
+      "order": 4
     },
     {
-      "id": 4,
+      "id": 5,
       "title": "DevVault",
       "description": "Local-first developer learning lab and component library with live previews, visual customizers, generated code, snippets, collections and offline storage.",
       "tech_stack": [
@@ -242,10 +259,10 @@
       "github_url": null,
       "live_url": null,
       "featured": true,
-      "order": 4
+      "order": 5
     },
     {
-      "id": 5,
+      "id": 6,
       "title": "Portfolio Website",
       "description": "This site: a Laravel project with a React and TypeScript front end, an admin panel, dark and light themes, and a static GitHub Pages build.",
       "tech_stack": [
@@ -258,10 +275,10 @@
       "github_url": "https://github.com/xSAMRATx/portfolio",
       "live_url": "https://xsamratx.github.io/",
       "featured": false,
-      "order": 5
+      "order": 6
     },
     {
-      "id": 6,
+      "id": 7,
       "title": "Role-Based Authentication",
       "description": "Laravel custom role-based auth system with manual login, permissions, and middleware (no external packages).",
       "tech_stack": [
@@ -272,10 +289,10 @@
       "github_url": "https://github.com/xSAMRATx/role-based-authentication",
       "live_url": null,
       "featured": false,
-      "order": 6
+      "order": 7
     },
     {
-      "id": 7,
+      "id": 8,
       "title": "Laravel React Inertia CRUD",
       "description": "A CRUD application built with Laravel, React and Inertia.",
       "tech_stack": [
@@ -288,10 +305,10 @@
       "github_url": "https://github.com/xSAMRATx/LARAVEL_REACT_INERTIA_CRUD",
       "live_url": null,
       "featured": false,
-      "order": 7
+      "order": 8
     },
     {
-      "id": 8,
+      "id": 9,
       "title": "Front-end design collection",
       "description": "16 HTML, CSS and JavaScript builds, live on GitHub Pages: Amazon, YouTube and Google clones, parallax site, restaurant, university, music and landing pages.",
       "tech_stack": [
@@ -303,10 +320,10 @@
       "github_url": "https://github.com/xSAMRATx/PROJECT",
       "live_url": "https://xsamratx.github.io/PROJECT/",
       "featured": false,
-      "order": 8
+      "order": 9
     },
     {
-      "id": 9,
+      "id": 10,
       "title": "ERP Sales Module",
       "description": "Sales module for an ERP system, built with Laravel and Blade.",
       "tech_stack": [
@@ -317,7 +334,7 @@
       "github_url": "https://github.com/xSAMRATx/erp_sales_module",
       "live_url": null,
       "featured": false,
-      "order": 9
+      "order": 10
     }
   ],
   "experiences": [
