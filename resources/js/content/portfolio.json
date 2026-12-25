@@ -3,7 +3,7 @@
     "id": 1,
     "name": "Md. Abdul Aziz Samrat",
     "title": "Software Engineer · Laravel Backend & Vue/React Frontend",
-    "bio": "Software engineer focused on Laravel backends, with Vue/Nuxt and React on the front end. I build web applications across travel, parcel delivery, e-commerce, ERP, HRM and CRM: RESTful APIs, real-time features, payment and SMS gateway integrations, MySQL optimisation and production servers. I also build open-source learning tools for Laravel and Vue developers.",
+    "bio": "Software engineer focused on Laravel backends, with Vue/Nuxt and React on the front end. I have worked on travel, parcel delivery, e-commerce, ERP, HRM and CRM systems, including RESTful APIs, real-time features, and payment and SMS gateway integrations. I also build open-source tools for Laravel and Vue developers.",
     "email": "mdabdulazizsamrat@gmail.com",
     "location": "Dhaka, Bangladesh",
     "social_links": {
@@ -182,7 +182,7 @@
     {
       "id": 1,
       "title": "SamMart — E-commerce Platform",
-      "description": "Full e-commerce platform: shop with search and filters, cart and coupons, cash-on-delivery and Stripe online payment with verified webhooks, invoice PDF, order emails, and an admin dashboard with analytics. Covered by automated tests.",
+      "description": "Personal e-commerce project: product search and filters, cart and coupons, cash on delivery and Stripe payment with verified webhooks, invoice PDF, order emails, and an admin dashboard with analytics. Covered by automated tests.",
       "tech_stack": [
         "Laravel 13",
         "React 19",
@@ -354,7 +354,7 @@
       "start_date": "2025-07-01",
       "end_date": "2026-04-30",
       "is_current": false,
-      "description": "Developed and maintained e-commerce products and client customisations.\nBuilt and maintained REST APIs for Flutter apps, tested with Postman.\nIntegrated payment and SMS gateways.\nManaged server environments for stability and uptime."
+      "description": "Developed and maintained e-commerce products and client customisations.\nBuilt and maintained REST APIs for Flutter apps, tested with Postman.\nIntegrated payment and SMS gateways.\nManaged server environments for deployed projects."
     },
     {
       "id": 3,
@@ -363,7 +363,7 @@
       "start_date": "2024-05-01",
       "end_date": "2025-04-30",
       "is_current": false,
-      "description": "Built ERP, CRM and HRM modules.\nLed payroll, attendance, leave and employee management features.\nImproved performance with advanced Laravel patterns.\nWorked with international clients via Fiverr and Upwork."
+      "description": "Built ERP, CRM and HRM modules.\nDeveloped payroll, attendance, leave and employee management features.\nWorked with international clients via Fiverr and Upwork."
     },
     {
       "id": 4,
