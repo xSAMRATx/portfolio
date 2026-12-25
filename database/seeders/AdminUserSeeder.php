@@ -10,7 +10,7 @@ class AdminUserSeeder extends Seeder
 {
     public function run(): void
     {
-        $email = config('portfolio.admin_email');
+        $email = mb_strtolower(trim((string) config('portfolio.admin_email')));
         $password = config('portfolio.admin_password');
 
         if (! $email || ! $password) {
@@ -19,10 +19,19 @@ class AdminUserSeeder extends Seeder
             return;
         }
 
-        User::updateOrCreate(
-            ['email' => $email],
-            ['name' => 'Admin', 'password' => Hash::make($password)],
-        );
+        if (strlen($password) < 8) {
+            $this->command?->error('ADMIN_PASSWORD must be at least 8 characters — skipping admin user.');
+
+            return;
+        }
+
+        // Match an existing account whatever casing it was seeded with, then store it lower-case.
+        $admin = User::query()->whereRaw('lower(email) = ?', [$email])->first() ?? new User;
+        $admin->forceFill([
+            'name' => 'Admin',
+            'email' => $email,
+            'password' => Hash::make($password),
+        ])->save();
 
         $this->command?->info("Admin user ready: {$email}");
     }

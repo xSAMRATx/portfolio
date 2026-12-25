@@ -20,6 +20,6 @@ class AppServiceProvider extends ServiceProvider
         RateLimiter::for('contact', fn (Request $request) => Limit::perMinute(5)->by($request->ip()));
 
         // Admin login: 10 attempts per minute per IP + email.
-        RateLimiter::for('login', fn (Request $request) => Limit::perMinute(10)->by($request->ip().'|'.$request->input('email')));
+        RateLimiter::for('login', fn (Request $request) => Limit::perMinute(10)->by($request->ip().'|'.mb_strtolower(trim((string) $request->input('email')))));
     }
 }

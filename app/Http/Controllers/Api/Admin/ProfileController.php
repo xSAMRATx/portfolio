@@ -7,6 +7,7 @@ use App\Http\Requests\Admin\CvUploadRequest;
 use App\Http\Requests\Admin\ProfileRequest;
 use App\Http\Resources\ProfileResource;
 use App\Models\Profile;
+use Illuminate\Support\Facades\File;
 
 class ProfileController extends Controller
 {
@@ -36,7 +37,7 @@ class ProfileController extends Controller
 
     public function removeCv(): ProfileResource
     {
-        @unlink(public_path('uploads/cv.pdf'));
+        File::delete(public_path('uploads/cv.pdf'));
 
         $profile = Profile::current();
         $profile->update(['cv_path' => null]);
