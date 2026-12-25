@@ -18,9 +18,9 @@ class PortfolioSeeder extends Seeder
             'name' => 'Md. Abdul Aziz Samrat',
             'title' => 'Software Engineer · Laravel Backend & Vue/React Frontend',
             'bio' => 'Software engineer focused on Laravel backends, with Vue/Nuxt and React on the front end. '
-                .'I build web applications across travel, parcel delivery, e-commerce, ERP, HRM and CRM: RESTful APIs, '
-                .'real-time features, payment and SMS gateway integrations, MySQL optimisation and production servers. '
-                .'I also build open-source learning tools for Laravel and Vue developers.',
+                .'I have worked on travel, parcel delivery, e-commerce, ERP, HRM and CRM systems, including RESTful APIs, '
+                .'real-time features, and payment and SMS gateway integrations. '
+                .'I also build open-source tools for Laravel and Vue developers.',
             'email' => 'mdabdulazizsamrat@gmail.com',
             'location' => 'Dhaka, Bangladesh',
             'social_links' => [
@@ -49,7 +49,7 @@ class PortfolioSeeder extends Seeder
         $projects = [
             [
                 'title' => 'SamMart — E-commerce Platform',
-                'description' => 'Full e-commerce platform: shop with search and filters, cart and coupons, cash-on-delivery and Stripe online payment with verified webhooks, invoice PDF, order emails, and an admin dashboard with analytics. Covered by automated tests.',
+                'description' => 'Personal e-commerce project: product search and filters, cart and coupons, cash on delivery and Stripe payment with verified webhooks, invoice PDF, order emails, and an admin dashboard with analytics. Covered by automated tests.',
                 'tech_stack' => ['Laravel 13', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'Stripe'],
                 'repo' => 'sammart',
                 'featured' => true,
@@ -155,7 +155,7 @@ class PortfolioSeeder extends Seeder
                 'description' => "Developed and maintained e-commerce products and client customisations.\n"
                     ."Built and maintained REST APIs for Flutter apps, tested with Postman.\n"
                     ."Integrated payment and SMS gateways.\n"
-                    .'Managed server environments for stability and uptime.',
+                    .'Managed server environments for deployed projects.',
             ],
             [
                 'company' => 'CodeCloud Technology',
@@ -163,8 +163,7 @@ class PortfolioSeeder extends Seeder
                 'start_date' => '2024-05-01',
                 'end_date' => '2025-04-30',
                 'description' => "Built ERP, CRM and HRM modules.\n"
-                    ."Led payroll, attendance, leave and employee management features.\n"
-                    ."Improved performance with advanced Laravel patterns.\n"
+                    ."Developed payroll, attendance, leave and employee management features.\n"
                     .'Worked with international clients via Fiverr and Upwork.',
             ],
             [
