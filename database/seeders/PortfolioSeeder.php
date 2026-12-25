@@ -143,8 +143,8 @@ class PortfolioSeeder extends Seeder
             ],
             [
                 'title' => 'ERP Sales Module',
-                'description' => 'Sales module for an ERP system, built with Laravel and Blade.',
-                'tech_stack' => ['Laravel', 'Blade'],
+                'description' => 'Personal project: full sales module for an ERP system (Laravel 13, Blade, Tailwind CSS 4): customers and products, stock-safe multi-product sales with server-side totals, printable invoices, dashboard, and reports with CSV export. Tested.',
+                'tech_stack' => ['Laravel 13', 'Blade', 'Tailwind CSS 4'],
                 'repo' => 'erp_sales_module',
                 'featured' => false,
             ],

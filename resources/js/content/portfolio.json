@@ -392,10 +392,11 @@
     {
       "id": 14,
       "title": "ERP Sales Module",
-      "description": "Sales module for an ERP system, built with Laravel and Blade.",
+      "description": "Personal project: full sales module for an ERP system (Laravel 13, Blade, Tailwind CSS 4): customers and products, stock-safe multi-product sales with server-side totals, printable invoices, dashboard, and reports with CSV export. Tested.",
       "tech_stack": [
-        "Laravel",
-        "Blade"
+        "Laravel 13",
+        "Blade",
+        "Tailwind CSS 4"
       ],
       "image_url": null,
       "github_url": "https://github.com/xSAMRATx/erp_sales_module",
