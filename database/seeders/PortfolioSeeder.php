@@ -55,6 +55,13 @@ class PortfolioSeeder extends Seeder
                 'featured' => true,
             ],
             [
+                'title' => 'TeamDesk — Multi-Tenant HR SaaS',
+                'description' => 'Personal multi-tenant HR SaaS project: isolated company workspaces, member invites and roles, departments, attendance, leave approval with balance, announcements, Free/Pro plan limits and demo Stripe billing with verified webhooks. Covered by automated tests.',
+                'tech_stack' => ['Laravel 13', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'Stripe'],
+                'repo' => 'teamdesk',
+                'featured' => true,
+            ],
+            [
                 'title' => 'Laravel + Vue Lab',
                 'description' => 'A complete 100-level learning path for Vue 3 inside Laravel: live demos, file-by-file flow explanations, popular packages, uploads, relationships, queues, real-time features and testing.',
                 'tech_stack' => ['Laravel 12', 'Vue 3', 'TypeScript', 'Tailwind CSS', 'Vite'],
