@@ -54,7 +54,7 @@ function ProjectCard({ project }: { project: Project }) {
             {project.live_url && (
               <a href={project.live_url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-muted hover:text-accent">
                 <Icon name="external" className="size-4" />
-                Live demo<span className="sr-only"> of {project.title}</span>
+                {project.live_url.includes('packagist.org') ? 'Packagist' : 'Live demo'}<span className="sr-only"> of {project.title}</span>
               </a>
             )}
           </div>

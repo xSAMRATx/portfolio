@@ -56,9 +56,10 @@ class PortfolioSeeder extends Seeder
             ],
             [
                 'title' => 'Flow Tracer — Laravel Element Flow',
-                'description' => 'Open-source Laravel developer tool: Alt+click any element to trace its full flow through CSS, JavaScript, routes, middleware, controllers, queries and responses, with file:line editor links.',
+                'description' => 'Open-source Laravel developer tool, live on Packagist: Alt+click any element to trace its full flow through CSS, JavaScript, routes, middleware, controllers, queries and responses, with file:line editor links. Install: composer require --dev xsamratx/laravel-element-flow',
                 'tech_stack' => ['PHP', 'Laravel', 'JavaScript', 'Vite'],
                 'repo' => 'laravel-element-flow',
+                'live' => 'https://packagist.org/packages/xsamratx/laravel-element-flow',
                 'featured' => true,
             ],
             [
