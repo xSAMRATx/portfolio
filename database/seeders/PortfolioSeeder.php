@@ -77,7 +77,7 @@ class PortfolioSeeder extends Seeder
             ],
             [
                 'title' => 'DocMind — AI Document Tool',
-                'description' => 'Personal AI document project: upload PDF, DOCX or TXT to extract and chunk text, search it, get a summary and ask questions with chunk citations. Runs with a local engine by default, so no paid AI key is needed; an optional OpenAI-compatible provider falls back to local on failure. Covered by automated tests.',
+                'description' => 'Personal AI document project: upload PDF, DOCX or TXT to extract and chunk text, search it, get an extractive summary and ask keyword questions with chunk citations. Runs with a local extractive engine by default, so no paid AI key is needed; an optional OpenAI-compatible provider falls back to local on failure. Covered by automated tests.',
                 'tech_stack' => ['Laravel 13', 'React 19', 'TypeScript', 'Tailwind CSS 4'],
                 'repo' => 'ai-document-tool',
                 'featured' => true,
