@@ -215,6 +215,56 @@
     },
     {
       "id": 3,
+      "title": "SupportDesk — Real-Time Chat / Support",
+      "description": "Personal real-time support project: customers open tickets and chat live with agents, with typing indicators, read receipts, presence, internal notes, canned replies, SLA flags and admin stats. Real-time over Laravel Reverb with a polling fallback. Covered by automated tests.",
+      "tech_stack": [
+        "Laravel 13",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS 4",
+        "Laravel Reverb"
+      ],
+      "image_url": null,
+      "github_url": "https://github.com/xSAMRATx/chat-support",
+      "live_url": null,
+      "featured": true,
+      "order": 3
+    },
+    {
+      "id": 4,
+      "title": "NotifyHub — Go Notification Microservice",
+      "description": "Personal Go microservice: one REST API to send webhook, email and SMS notifications, with a worker queue, retries with backoff, dead-letter handling, idempotency, API-key and JWT auth, rate limiting and signed webhooks. SMS is a log/demo channel. Covered by automated tests.",
+      "tech_stack": [
+        "Go",
+        "REST API",
+        "Redis",
+        "PostgreSQL",
+        "Prometheus"
+      ],
+      "image_url": null,
+      "github_url": "https://github.com/xSAMRATx/notifyhub",
+      "live_url": null,
+      "featured": true,
+      "order": 4
+    },
+    {
+      "id": 5,
+      "title": "DocMind — AI Document Tool",
+      "description": "Personal AI document project: upload PDF, DOCX or TXT to extract and chunk text, search it, get a summary and ask questions with chunk citations. Runs with a local engine by default, so no paid AI key is needed; an optional OpenAI-compatible provider falls back to local on failure. Covered by automated tests.",
+      "tech_stack": [
+        "Laravel 13",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS 4"
+      ],
+      "image_url": null,
+      "github_url": "https://github.com/xSAMRATx/ai-document-tool",
+      "live_url": null,
+      "featured": true,
+      "order": 5
+    },
+    {
+      "id": 6,
       "title": "Laravel + Vue Lab",
       "description": "A complete 100-level learning path for Vue 3 inside Laravel: live demos, file-by-file flow explanations, popular packages, uploads, relationships, queues, real-time features and testing.",
       "tech_stack": [
@@ -228,10 +278,10 @@
       "github_url": "https://github.com/xSAMRATx/laravel-vue-lab",
       "live_url": null,
       "featured": true,
-      "order": 3
+      "order": 6
     },
     {
-      "id": 4,
+      "id": 7,
       "title": "Flow Tracer — Laravel Element Flow",
       "description": "Open-source Laravel developer tool, live on Packagist: Alt+click any element to trace its full flow through CSS, JavaScript, routes, middleware, controllers, queries and responses, with file:line editor links. Install: composer require --dev xsamratx/laravel-element-flow",
       "tech_stack": [
@@ -244,10 +294,10 @@
       "github_url": "https://github.com/xSAMRATx/laravel-element-flow",
       "live_url": "https://packagist.org/packages/xsamratx/laravel-element-flow",
       "featured": true,
-      "order": 4
+      "order": 7
     },
     {
-      "id": 5,
+      "id": 8,
       "title": "Bio Vault",
       "description": "Private personal vault with CV and marriage bio-data builders, multiple templates, PDF and DOCX export, documents, bills, expenses, notes and backup/restore.",
       "tech_stack": [
@@ -260,10 +310,10 @@
       "github_url": null,
       "live_url": null,
       "featured": true,
-      "order": 5
+      "order": 8
     },
     {
-      "id": 6,
+      "id": 9,
       "title": "DevVault",
       "description": "Local-first developer learning lab and component library with live previews, visual customizers, generated code, snippets, collections and offline storage.",
       "tech_stack": [
@@ -276,10 +326,10 @@
       "github_url": null,
       "live_url": null,
       "featured": true,
-      "order": 6
+      "order": 9
     },
     {
-      "id": 7,
+      "id": 10,
       "title": "Portfolio Website",
       "description": "This site: a Laravel project with a React and TypeScript front end, an admin panel, dark and light themes, and a static GitHub Pages build.",
       "tech_stack": [
@@ -292,10 +342,10 @@
       "github_url": "https://github.com/xSAMRATx/portfolio",
       "live_url": "https://xsamratx.github.io/",
       "featured": false,
-      "order": 7
+      "order": 10
     },
     {
-      "id": 8,
+      "id": 11,
       "title": "Role-Based Authentication",
       "description": "Laravel custom role-based auth system with manual login, permissions, and middleware (no external packages).",
       "tech_stack": [
@@ -306,10 +356,10 @@
       "github_url": "https://github.com/xSAMRATx/role-based-authentication",
       "live_url": null,
       "featured": false,
-      "order": 8
+      "order": 11
     },
     {
-      "id": 9,
+      "id": 12,
       "title": "Laravel React Inertia CRUD",
       "description": "A CRUD application built with Laravel, React and Inertia.",
       "tech_stack": [
@@ -322,10 +372,10 @@
       "github_url": "https://github.com/xSAMRATx/LARAVEL_REACT_INERTIA_CRUD",
       "live_url": null,
       "featured": false,
-      "order": 9
+      "order": 12
     },
     {
-      "id": 10,
+      "id": 13,
       "title": "Front-end design collection",
       "description": "16 HTML, CSS and JavaScript builds, live on GitHub Pages: Amazon, YouTube and Google clones, parallax site, restaurant, university, music and landing pages.",
       "tech_stack": [
@@ -337,10 +387,10 @@
       "github_url": "https://github.com/xSAMRATx/PROJECT",
       "live_url": "https://xsamratx.github.io/PROJECT/",
       "featured": false,
-      "order": 10
+      "order": 13
     },
     {
-      "id": 11,
+      "id": 14,
       "title": "ERP Sales Module",
       "description": "Sales module for an ERP system, built with Laravel and Blade.",
       "tech_stack": [
@@ -351,7 +401,7 @@
       "github_url": "https://github.com/xSAMRATx/erp_sales_module",
       "live_url": null,
       "featured": false,
-      "order": 11
+      "order": 14
     }
   ],
   "experiences": [

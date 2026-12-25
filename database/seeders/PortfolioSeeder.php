@@ -62,6 +62,27 @@ class PortfolioSeeder extends Seeder
                 'featured' => true,
             ],
             [
+                'title' => 'SupportDesk — Real-Time Chat / Support',
+                'description' => 'Personal real-time support project: customers open tickets and chat live with agents, with typing indicators, read receipts, presence, internal notes, canned replies, SLA flags and admin stats. Real-time over Laravel Reverb with a polling fallback. Covered by automated tests.',
+                'tech_stack' => ['Laravel 13', 'React 19', 'TypeScript', 'Tailwind CSS 4', 'Laravel Reverb'],
+                'repo' => 'chat-support',
+                'featured' => true,
+            ],
+            [
+                'title' => 'NotifyHub — Go Notification Microservice',
+                'description' => 'Personal Go microservice: one REST API to send webhook, email and SMS notifications, with a worker queue, retries with backoff, dead-letter handling, idempotency, API-key and JWT auth, rate limiting and signed webhooks. SMS is a log/demo channel. Covered by automated tests.',
+                'tech_stack' => ['Go', 'REST API', 'Redis', 'PostgreSQL', 'Prometheus'],
+                'repo' => 'notifyhub',
+                'featured' => true,
+            ],
+            [
+                'title' => 'DocMind — AI Document Tool',
+                'description' => 'Personal AI document project: upload PDF, DOCX or TXT to extract and chunk text, search it, get a summary and ask questions with chunk citations. Runs with a local engine by default, so no paid AI key is needed; an optional OpenAI-compatible provider falls back to local on failure. Covered by automated tests.',
+                'tech_stack' => ['Laravel 13', 'React 19', 'TypeScript', 'Tailwind CSS 4'],
+                'repo' => 'ai-document-tool',
+                'featured' => true,
+            ],
+            [
                 'title' => 'Laravel + Vue Lab',
                 'description' => 'A complete 100-level learning path for Vue 3 inside Laravel: live demos, file-by-file flow explanations, popular packages, uploads, relationships, queues, real-time features and testing.',
                 'tech_stack' => ['Laravel 12', 'Vue 3', 'TypeScript', 'Tailwind CSS', 'Vite'],
