@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Navigate, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { adminApi, auth } from '../../api/client'
+import Logo from '../../components/Logo'
 import ThemeToggle from '../../components/ThemeToggle'
 import Icon, { type IconName } from '../../components/ui/Icon'
 import { button } from '../../components/ui/styles'
@@ -52,7 +53,7 @@ export default function AdminLayout() {
   const sidebar = (
     <div className="flex h-full flex-col">
       <div className="flex h-16 items-center gap-2.5 px-5">
-        <span className="grid size-8 place-items-center rounded-lg bg-accent text-xs font-bold text-on-accent">AS</span>
+        <Logo className="size-8 rounded-lg" />
         <span className="font-semibold text-fg">Portfolio admin</span>
       </div>
       <nav aria-label="Admin" className="flex-1 space-y-1 px-3 py-4">

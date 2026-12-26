@@ -28,12 +28,3 @@ export function yearsSince(isoDates: string[]): number | null {
   const earliest = Math.min(...isoDates.map((d) => new Date(d).getTime()))
   return Math.floor((Date.now() - earliest) / (365.25 * 24 * 3600 * 1000))
 }
-
-export const initials = (name: string): string =>
-  name
-    .replace(/[^A-Za-z ]/g, '')
-    .split(' ')
-    .filter(Boolean)
-    .slice(-2)
-    .map((w) => w[0])
-    .join('')

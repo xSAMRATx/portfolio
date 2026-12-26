@@ -1,6 +1,7 @@
 import { useEffect, useState, type FormEvent } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { adminApi, ApiError, auth } from '../../api/client'
+import Logo from '../../components/Logo'
 import ThemeToggle from '../../components/ThemeToggle'
 import FormField from '../../components/ui/FormField'
 import Icon from '../../components/ui/Icon'
@@ -48,7 +49,7 @@ export default function AdminLogin() {
       </div>
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
-          <span className="mx-auto grid size-12 place-items-center rounded-2xl bg-accent text-sm font-bold text-on-accent">AS</span>
+          <Logo className="mx-auto size-12 rounded-2xl" />
           <h1 className="mt-4 text-2xl font-bold tracking-tight text-fg">Welcome back</h1>
           <p className="mt-1 text-sm text-muted">Sign in to manage your portfolio.</p>
         </div>
