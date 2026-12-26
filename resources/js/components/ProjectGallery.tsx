@@ -1,12 +1,14 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { KeyboardEvent, PointerEvent } from 'react'
 import type { Project } from '../api/types'
 import { projectSlides } from '../lib/projectGallery'
 import Icon from './ui/Icon'
 
 /**
- * Slidable project thumbnails: native swipe/scroll-snap track, mouse drag,
- * arrow + dot controls and keyboard support. Fixed 16/9 box, so no layout shift.
+ * Slidable project thumbnails: auto-slides while on screen (pauses on hover,
+ * focus, touch or drag, and for reduced-motion users), native swipe/scroll-snap
+ * track, mouse drag, arrow + dot controls and keyboard support.
+ * Fixed 16/9 box, so no layout shift.
  */
 export default function ProjectGallery({ project }: { project: Project }) {
   const slides = projectSlides(project)
@@ -14,6 +16,35 @@ export default function ProjectGallery({ project }: { project: Project }) {
   const drag = useRef<{ startX: number; startScroll: number } | null>(null)
   const [index, setIndex] = useState(0)
   const [dragging, setDragging] = useState(false)
+  const [paused, setPaused] = useState(false)
+  const [inView, setInView] = useState(false)
+
+  // Only auto-slide cards actually on screen.
+  useEffect(() => {
+    const track = trackRef.current
+    if (!track || slides.length < 2) return
+    const observer = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), {
+      threshold: 0.4,
+    })
+    observer.observe(track)
+    return () => observer.disconnect()
+  }, [slides.length])
+
+  useEffect(() => {
+    if (slides.length < 2 || paused || dragging || !inView) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    // Slight per-project offset so visible cards do not all slide in sync.
+    const offset = [...project.title].reduce((sum, ch) => sum + ch.charCodeAt(0), 0) % 5
+    const timer = window.setInterval(() => {
+      const track = trackRef.current
+      if (!track || track.clientWidth === 0) return
+      const current = Math.round(track.scrollLeft / track.clientWidth)
+      const next = (current + 1) % slides.length
+      track.scrollTo({ left: next * track.clientWidth, behavior: 'smooth' })
+      setIndex(next)
+    }, 3500 + offset * 400)
+    return () => window.clearInterval(timer)
+  }, [slides.length, paused, dragging, inView, project.title])
 
   if (slides.length === 0) {
     return (
@@ -75,6 +106,12 @@ export default function ProjectGallery({ project }: { project: Project }) {
       aria-roledescription="carousel"
       aria-label={`${project.title} images`}
       className="relative size-full"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      onFocus={() => setPaused(true)}
+      onBlur={() => setPaused(false)}
+      onTouchStart={() => setPaused(true)}
+      onTouchEnd={() => setPaused(false)}
     >
       <div
         ref={trackRef}

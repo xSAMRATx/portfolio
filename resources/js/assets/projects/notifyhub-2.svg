@@ -15,5 +15,4 @@
 <rect x="1002" y="252" width="112" height="52" rx="14" fill="#ffffff" fill-opacity="0.12"/><circle cx="1024" cy="278" r="10" fill="#2dd4bf"/><text x="1044" y="285" font-size="16" font-weight="700" fill="#fff">Queue</text><rect x="1002" y="324" width="112" height="52" rx="14" fill="#ffffff" fill-opacity="0.12"/><circle cx="1024" cy="350" r="10" fill="#2dd4bf"/><text x="1044" y="357" font-size="16" font-weight="700" fill="#fff">Workers</text><rect x="1002" y="396" width="112" height="52" rx="14" fill="#ffffff" fill-opacity="0.12"/><circle cx="1024" cy="422" r="10" fill="#2dd4bf"/><text x="1044" y="429" font-size="16" font-weight="700" fill="#fff">Priority</text>
 <rect x="1002" y="478" width="112" height="42" rx="21" fill="#2dd4bf"/><text x="1058" y="506" text-anchor="middle" font-size="17" font-weight="800" fill="#042f2e">Open</text>
 </g>
-<text x="1140" y="640" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#ffffff" fill-opacity="0.45">feature artwork</text>
 </svg>
