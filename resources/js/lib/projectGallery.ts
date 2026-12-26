@@ -7,7 +7,7 @@ export interface ProjectSlide {
 }
 
 /**
- * Feature slides for each project card (resources/js/assets/projects/<slug>-1..4.svg), App Store
+ * Feature slides for each project card (resources/js/assets/projects/<slug>-<n>.svg (count varies by project)), App Store
  * style: each slide showcases one real feature in flow order, with a caption. Branded feature
  * artwork, not screenshots.
  * Keyed by GitHub repo name so a title edit in the admin panel cannot break the gallery;
