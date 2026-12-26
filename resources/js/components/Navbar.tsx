@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { useActiveSection } from '../hooks/useActiveSection'
-import { initials } from '../lib/format'
+import Logo from './Logo'
 import ThemeToggle from './ThemeToggle'
 import Icon from './ui/Icon'
 import { button } from './ui/styles'
@@ -52,7 +52,7 @@ export default function Navbar({ name, links }: { name: string; links: NavLinkIt
       </a>
       <nav aria-label="Main" className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <a href="#top" className="flex items-center gap-2.5 font-bold tracking-tight text-fg" aria-label={`${name}, back to top`}>
-          <span className="grid size-9 place-items-center rounded-xl bg-accent text-sm text-on-accent">{initials(name)}</span>
+          <Logo />
           <span className="hidden sm:inline">{name.replace(/^Md\.\s*/, '')}</span>
         </a>
 
