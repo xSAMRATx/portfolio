@@ -12,6 +12,10 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  build: {
+    // Project cover SVGs stay separate files so cards lazy-load them instead of bloating the JS bundle.
+    assetsInlineLimit: (filePath) => (filePath.endsWith('.svg') ? false : undefined),
+  },
   server: {
     watch: {
       ignored: ['**/storage/framework/views/**'],

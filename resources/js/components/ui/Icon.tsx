@@ -3,6 +3,8 @@ import type { SVGProps } from 'react'
 // Small hand-drawn icon set (stroke icons follow the text colour). No icon font or CDN.
 const paths = {
   arrowRight: <path d="M5 12h14M13 6l6 6-6 6" />,
+  chevronLeft: <path d="m14 6-6 6 6 6" />,
+  chevronRight: <path d="m10 6 6 6-6 6" />,
   arrowUp: <path d="M12 19V5M6 11l6-6 6 6" />,
   download: <path d="M12 4v11M7 10l5 5 5-5M5 20h14" />,
   mail: (

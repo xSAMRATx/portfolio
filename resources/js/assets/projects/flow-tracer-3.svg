@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#431407"/><stop offset="1" stop-color="#ea580c"/></linearGradient>
+<radialGradient id="glow" cx="0.9" cy="0.05" r="0.9"><stop offset="0" stop-color="#fdba74" stop-opacity="0.4"/><stop offset="1" stop-color="#fdba74" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0v48" fill="none" stroke="#ffffff" stroke-opacity="0.07"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#grid)"/><rect width="1200" height="675" fill="url(#glow)"/>
+<g font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+<rect x="80" y="92" width="230" height="44" rx="22" fill="#fdba74"/>
+<text x="195" y="122" text-anchor="middle" font-size="22" font-weight="800" fill="#431407">STEP 3 OF 4</text>
+<text x="80" y="196" font-size="27" font-weight="700" letter-spacing="4" fill="#fdba74">FLOW TRACER</text>
+<text x="78" y="262" font-size="56" font-weight="800" fill="#ffffff">Jump to code</text>
+<text x="80" y="354" font-size="30" fill="#ffffff" fill-opacity="0.82">Every node links to the exact file</text><text x="80" y="396" font-size="30" fill="#ffffff" fill-opacity="0.82">and line in your editor.</text><circle cx="92" cy="585" r="6" fill="#ffffff" fill-opacity="0.35"/><circle cx="126" cy="585" r="6" fill="#ffffff" fill-opacity="0.35"/><circle cx="160" cy="585" r="9" fill="#fdba74" fill-opacity="1"/><circle cx="194" cy="585" r="6" fill="#ffffff" fill-opacity="0.35"/>
+<rect x="660" y="120" width="460" height="435" rx="28" fill="#0b1220" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/><circle cx="694" cy="154" r="8" fill="#f87171"/><circle cx="722" cy="154" r="8" fill="#facc15"/><circle cx="750" cy="154" r="8" fill="#4ade80"/><rect x="780" y="140" width="300" height="28" rx="14" fill="#ffffff" fill-opacity="0.12"/><text x="696" y="246" font-family="ui-monospace, Menlo, monospace" font-size="23" fill="#fdba74">routes/web.php:42</text><rect x="696" y="262" width="120" height="9" rx="4" fill="#ffffff" fill-opacity="0.18"/><text x="696" y="326" font-family="ui-monospace, Menlo, monospace" font-size="23" fill="#ffffff">OrderController.php:87</text><rect x="696" y="342" width="187" height="9" rx="4" fill="#ffffff" fill-opacity="0.18"/><text x="696" y="406" font-family="ui-monospace, Menlo, monospace" font-size="23" fill="#ffffff">order.blade.php:12</text><rect x="696" y="422" width="254" height="9" rx="4" fill="#ffffff" fill-opacity="0.18"/><text x="696" y="486" font-family="ui-monospace, Menlo, monospace" font-size="23" fill="#ffffff">app.css:130</text><rect x="696" y="502" width="141" height="9" rx="4" fill="#ffffff" fill-opacity="0.18"/>
+</g>
+<text x="1140" y="640" text-anchor="end" font-family="Inter, system-ui, sans-serif" font-size="17" fill="#ffffff" fill-opacity="0.45">feature artwork</text>
+</svg>

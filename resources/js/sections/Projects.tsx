@@ -1,4 +1,5 @@
 import type { Project } from '../api/types'
+import ProjectGallery from '../components/ProjectGallery'
 import Reveal from '../components/Reveal'
 import Section from '../components/Section'
 import Skeleton from '../components/Skeleton'
@@ -8,23 +9,9 @@ function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-card transition duration-300 hover:-translate-y-1 hover:border-accent/50 hover:shadow-xl hover:shadow-accent/5 motion-reduce:hover:translate-y-0">
       <div className="relative aspect-[16/9] overflow-hidden border-b border-line bg-card-2">
-        {project.image_url ? (
-          <img
-            src={project.image_url}
-            alt=""
-            loading="lazy"
-            decoding="async"
-            className="size-full object-cover transition duration-500 group-hover:scale-105 motion-reduce:group-hover:scale-100"
-          />
-        ) : (
-          <div className="grid size-full place-items-center bg-[radial-gradient(circle_at_30%_20%,var(--accent-soft),transparent_60%)]">
-            <span className="grid size-16 place-items-center rounded-2xl border border-line bg-card text-accent shadow-sm transition duration-300 group-hover:scale-110 motion-reduce:group-hover:scale-100">
-              <Icon name="code" className="size-8" />
-            </span>
-          </div>
-        )}
+        <ProjectGallery project={project} />
         {project.featured && (
-          <span className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-on-accent">
+          <span className="pointer-events-none absolute top-3 left-3 z-10 inline-flex items-center gap-1 rounded-full bg-accent px-2.5 py-1 text-xs font-semibold text-on-accent">
             <Icon name="star" className="size-3.5" />
             Featured
           </span>
