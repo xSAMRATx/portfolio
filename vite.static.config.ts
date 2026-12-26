@@ -21,7 +21,7 @@ function pagesFiles(): Plugin {
     closeBundle() {
       // GitHub Pages serves 404.html for unknown paths; it boots the same app, which shows the React 404 page.
       copyFileSync(resolve(outDir, 'index.html'), resolve(outDir, '404.html'))
-      for (const logo of ['logo.png', 'logo-light.png', 'logo-dark.png']) {
+      for (const logo of ['logo.png', 'logo.svg', 'logo-light.svg', 'logo-dark.svg']) {
         copyFileSync(resolve(import.meta.dirname, 'public', logo), resolve(outDir, logo))
       }
       writeFileSync(resolve(outDir, '.nojekyll'), '')
