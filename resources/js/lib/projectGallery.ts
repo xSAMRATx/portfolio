@@ -1,4 +1,5 @@
 import type { Project } from '../api/types'
+import { slideCaptions } from './projectSlideCaptions'
 
 export interface ProjectSlide {
   src: string
@@ -6,8 +7,9 @@ export interface ProjectSlide {
 }
 
 /**
- * Cover-art slides for each project card (resources/js/assets/projects/<slug>-1|2|3.svg):
- * 1 = cover, 2 = what it does, 3 = built with. They are branded cover artwork, not screenshots.
+ * Feature slides for each project card (resources/js/assets/projects/<slug>-1..4.svg), App Store
+ * style: each slide showcases one real feature in flow order, with a caption. Branded feature
+ * artwork, not screenshots.
  * Keyed by GitHub repo name so a title edit in the admin panel cannot break the gallery;
  * projects without a public repo fall back to their title.
  */
@@ -37,16 +39,15 @@ const files = import.meta.glob<string>('../assets/projects/*.svg', {
   import: 'default',
 })
 
-const slideLabels = ['cover artwork', 'what it does', 'tech stack']
 
 export function projectSlides(project: Project): ProjectSlide[] {
   const repo = project.github_url?.replace(/\/+$/, '').split('/').pop()?.toLowerCase()
   const slug = (repo && slugByRepo[repo]) || slugByTitle[project.title]
 
   if (slug) {
-    const slides = slideLabels.flatMap((label, i) => {
+    const slides = (slideCaptions[slug] ?? []).flatMap((caption, i) => {
       const src = files[`../assets/projects/${slug}-${i + 1}.svg`]
-      return src ? [{ src, alt: `${project.title} — ${label}` }] : []
+      return src ? [{ src, alt: `${project.title}: ${caption}` }] : []
     })
     if (slides.length > 0) return slides
   }
