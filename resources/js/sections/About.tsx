@@ -12,12 +12,12 @@ export default function About({ profile }: { profile: Profile }) {
   return (
     <Section id="about" eyebrow="About" title="A little about me">
       <div className="grid gap-8 lg:grid-cols-3">
-        <Reveal className="space-y-5 text-lg leading-relaxed text-pretty text-muted lg:col-span-2">
+        <Reveal className="min-w-0 space-y-5 text-lg leading-relaxed text-pretty text-muted lg:col-span-2">
           {paragraphs.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
         </Reveal>
-        <Reveal>
+        <Reveal className="min-w-0">
           <dl className={`${card} divide-y divide-line`}>
             {profile.location && (
               <div className="flex items-center gap-4 p-5">
