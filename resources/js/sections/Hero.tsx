@@ -81,7 +81,7 @@ export default function Hero({ profile, current, stats }: { profile: Profile; cu
           <dl className="mt-16 grid max-w-xl grid-cols-3 gap-4 motion-safe:animate-fade-up motion-safe:[animation-delay:150ms]">
             {stats.map((s) => (
               <div key={s.label} className="rounded-2xl border border-line bg-card/70 px-4 py-4 backdrop-blur">
-                <dt className="text-xs font-medium text-subtle sm:text-sm">{s.label}</dt>
+                <dt className="min-h-8 text-xs font-medium text-subtle sm:min-h-5 sm:text-sm">{s.label}</dt>
                 <dd className="mt-1 text-2xl font-bold tracking-tight text-fg sm:text-3xl">{s.value}</dd>
               </div>
             ))}
